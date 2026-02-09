@@ -1,0 +1,5 @@
+{
+  "name": "WorkLog Pro",
+  "description": "A professional work log generator that helps corporate employees track daily tasks, achievements, and blockers to generate structured end-of-day reports using Gemini AI.",
+  "requestFramePermissions": []
+}
